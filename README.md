@@ -16,6 +16,7 @@ Operational requests often begin in chat, but executing them directly against bu
 
 The defect workflow allows operators to review and update an existing Jira issue from Slack, without granting the language model access to Jira write credentials. The asset workflow establishes a separate request intake and persistence boundary for future approval automation.
 <img width="626" height="286" alt="image" src="https://github.com/user-attachments/assets/dc8ce166-2538-46ae-a276-341d9f0a1bc7" />
+<img width="758" height="351" alt="image" src="https://github.com/user-attachments/assets/5d692b3e-2fa1-413a-890d-b2f07a48eed1" />
 
 **Core design principle:** AI advises; an authorized human decides; deterministic application code executes.
 
@@ -68,8 +69,6 @@ The AWS environment is deployed in `us-east-1` (N-Virginia). Lambda execution lo
 | Operational visibility | CloudWatch Lambda logs (30-day retention), stored proposal outcomes, event records and DLQs support troubleshooting. |
 
 ## End-to-end defect workflow
-<img width="2502" height="1144" alt="image" src="https://github.com/user-attachments/assets/f96fd26f-efad-4aff-8d42-ca5a1a34971e" />
-<img width="2495" height="1160" alt="image" src="https://github.com/user-attachments/assets/14e85e65-bfa3-4446-be4e-12df3a4951e9" />
 
 Example Slack command:
 
