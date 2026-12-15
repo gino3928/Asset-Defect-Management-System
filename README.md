@@ -15,6 +15,7 @@
 Operational requests often begin in chat, but executing them directly against business systems creates security, reliability and accountability problems. This project separates request intake, asynchronous processing, AI-assisted risk analysis and authorized execution into independently permissioned components.
 
 The defect workflow allows operators to review and update an existing Jira issue from Slack, without granting the language model access to Jira write credentials. The asset workflow establishes a separate request intake and persistence boundary for future approval automation.
+<img width="626" height="286" alt="image" src="https://github.com/user-attachments/assets/dc8ce166-2538-46ae-a276-341d9f0a1bc7" />
 
 **Core design principle:** AI advises; an authorized human decides; deterministic application code executes.
 
